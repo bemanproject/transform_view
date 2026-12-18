@@ -85,7 +85,7 @@ You can disable building examples by setting CMake option `BEMAN_TRANSFORM_VIEW_
 | Compiler   | Version | C++ Standards | Standard Library  |
 |------------|---------|---------------|-------------------|
 | GCC        | 16-14   | C++26, C++23  | libstdc++         |
-| Clang      | 22-19   | C++26, C++23  | libstdc++, libc++ |
+| Clang      | 23-19   | C++26, C++23  | libstdc++, libc++ |
 | AppleClang | latest  | C++26, C++23  | libc++            |
 | MSVC       | latest  | C++23         | MSVC STL          |
 
