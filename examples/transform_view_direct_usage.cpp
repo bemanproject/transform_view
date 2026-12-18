@@ -4,6 +4,8 @@
 #include <beman/transform_view/transform_view.hpp>
 
 #if BEMAN_TRANSFORM_VIEW_USE_MODULES()
+import beman.transform_view;
+
 import std;
 #else
 #include <iostream>
